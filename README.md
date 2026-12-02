@@ -36,7 +36,7 @@ A Python-based rocket flight simulator developed independently as part of my A-L
 
 4. Run the simulator:
 
-   `python RocketLaunchSim.py`
+   `python rocketflightsim.py`
 
 ## Background
 
