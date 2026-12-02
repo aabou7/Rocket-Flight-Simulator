@@ -22,10 +22,6 @@ A Python-based rocket flight simulator developed independently as part of my A-L
 - Object-oriented programming
 - Numerical modelling
 
-## Screenshots
-
-
-
 ## Installation and Usage
 
 1. Install Python 3.
